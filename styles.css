@@ -595,10 +595,21 @@ transition: transform 0.5s;
 
 
 .dragover {
-    opacity: 30%;
-    background-color: pink;
+    opacity: 90%;
+    --background-color: pink;
    
 
+}
+
+#tablefavinner.dragover {
+    background-color: pink;
+    opacity: 60%;
+}
+
+
+#Bin.dragover {
+    background-color: rgb(174, 52, 73);
+    opacity: 90%;
 }
 
 .draggintosort{
