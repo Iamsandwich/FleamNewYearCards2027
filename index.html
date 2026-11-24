@@ -63,12 +63,20 @@
                  <button id="auto3">Spend 2000 coins for Mega Auto-click!</button>
                  <button id="auto4">Spend 4000 coins for Ultra Auto-click!</button>
                  <button id="auto5">Spend 8000 coins for Premium Auto-click!</button>
+
+                 <br><br>
+
+                 <button id="auto6">Spend 10000 coins for Rainbow Money Earner!</button>
+                 <button id="auto7">Spend 15000 coins for Obsidian Money Earner!</button>
+                 <button id="auto8">Spend 20000 coins for Diamond Money Earner!</button>
+
                  <button id="Cheat1">Debug cheat button - get 200</button>
 
 
                  
-            <br>
+            <br><br>
             <button id="ratfren">Activate the rat for 150 coins!</button>
+            <button id="Goblin">Activate the goblin for 500 coins!</button>
             <br>
 
 
@@ -1122,7 +1130,7 @@ function draggablecards() {
         var myTimer2;
         var myTimer3;
 
-        //button for autoclicker 1
+        //button for autoclickers
         var autoclickbegginer = document.getElementById("autobase")
         var autoclick1 = document.getElementById("auto");
         var autoclick2 = document.getElementById("auto2");
@@ -1131,8 +1139,15 @@ function draggablecards() {
         var autoclick5 = document.getElementById("auto5");
 
 
+        //buttons for moneyearners
+        var autoclick6 = document.getElementById("auto6");
+        var autoclick7 = document.getElementById("auto7");
+        var autoclick8 = document.getElementById("auto8");
+
+
 
         var rat = document.getElementById("ratfren");
+        var goblin = document.getElementById("Goblin");
 
         
         
@@ -3181,6 +3196,7 @@ wheremyfuckingcrads()
             coins = coins - 150;
             disp.innerHTML = count;
             MyTotalCoins.innerHTML = coins;
+
   ratclicked = 1;
   ratison = 1;
   console.log("clicked= ", ratison, "Rat on= ", ratclicked);
@@ -3201,6 +3217,37 @@ wheremyfuckingcrads()
 
     });
 
+    //Gobbo
+
+   Goblinclicked = 0;
+   Goblinison = 0;
+   Goblin.addEventListener("click", function () {
+          if (Goblinison==0, Goblinclicked==0, coins>=500){
+            //paytime
+            coins = coins - 500;
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+  Goblinclicked = 1;
+  Goblinison = 1;
+  console.log("clicked= ", Goblinison, "Gobbo on= ", Goblinclicked);
+  messages.innerHTML = "Goblin enabled!";
+  Goblin.disabled = true;
+  Goblin.innerHTML = "The goblin is active, he will bring you 200 coins every 6 seconds";
+
+  Goblinimage = document.createElement('img');
+  Goblinimage.src = "Img/Silly/goblin.gif";
+  
+  Goblin.appendChild(Goblinimage);
+
+          }
+          else if(coins<500){
+            console.log("Not enough coin! You only have:", coins, "you need 5-0");
+            messages.innerHTML = "Not enough coin for the Goblin!";
+        }
+
+    });
+
     // auto clicker BEGGINER
         let btnbegginer = document.getElementById("autobase");
         let autobaseon = 0;
@@ -3209,6 +3256,10 @@ wheremyfuckingcrads()
           if (autobaseon==0, clickedbase==0, coins>=50){
             //paytime
             coins = coins - 50;
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+
   clickedbase = 1;
   autobaseon = 1;
   console.log("clicked= ", clickedbase, "auto basic on= ", autobaseon);
@@ -3231,6 +3282,10 @@ wheremyfuckingcrads()
           if (autoon==0, clicked==0, coins>=200){
             //paytime
             coins = coins - 200;
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+
   clicked = 1;
   autoon = 1;
   console.log("clicked= ", clicked, "auto on= ", autoon);
@@ -3255,6 +3310,10 @@ wheremyfuckingcrads()
           if (autoon5==0, clicked5==0, coins>=8000){
             //paytime
             coins = coins - 8000;
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+
   clicked5 = 1;
   autoon5 = 1;
   console.log("clicked premium = ", clicked5, "auto on Premium = ", autoon5);
@@ -3281,6 +3340,10 @@ wheremyfuckingcrads()
           if (autoon4==0, clicked4==0, coins>=4000){
             //paytime
             coins = coins - 4000;
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+
   clicked4 = 1;
   autoon4 = 1;
   console.log("clicked ultra = ", clicked4, "auto on ultra = ", autoon4);
@@ -3306,6 +3369,10 @@ wheremyfuckingcrads()
           if (autoon3==0, clicked3==0, coins>=2000){
             //paytime
             coins = coins - 2000;
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+
   clicked3 = 1;
   autoon3 = 1;
   console.log("clicked x4 = ", clicked3, "auto on x4 = ", autoon3);
@@ -3331,6 +3398,10 @@ btn5.addEventListener("click", function () {
           if (autoon2==0, clicked2==0, coins>=1000){
             //paytime
             coins = coins - 1000;
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+
   clicked2 = 1;
   autoon2 = 1;
   console.log("clicked x2 = ", clicked2, "auto on x2 = ", autoon2);
@@ -3348,6 +3419,149 @@ btn5.addEventListener("click", function () {
 });
 
 
+
+        //Money earners
+        //Money earner Rainbow
+        let btnearner1 = document.getElementById("auto6");
+        let autoearn1 = 0;
+        let clickedearn1 = 0;
+        btnearner1.addEventListener("click", function () {
+          if (autoearn1==0, clickedearn1==0, coins>=10000){
+            //paytime
+            coins = coins - 10000;
+
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+            clickedearn1 = 1;
+            autoearn1 = 1;
+
+            console.log("clicked= ", Earner1, "auto Earner 1 on= ", autoearn1);
+            messages.innerHTML = "Rainbow Money Earner enabled! It will bring you 100 coins every 5 seconds";
+            btnearner1.disabled = true;
+            btnearner1.innerHTML = "Rainbow Money Earner active";
+          }
+          else if(coins<10000){
+            console.log("Not enough coin! You only have:", coins, "you need 10000");
+            messages.innerHTML = "Not enough coin for the Rainbow Money Earner!";
+        }
+
+});
+
+        document.getElementById("auto6").onclick = Earner1;
+        function Earner1(){
+        if (autoearn1==1) {
+        myTimer = setInterval(
+        function Counting() {
+        for (let i = 0; i < 100; i++) {
+  
+
+        document.getElementById('button1').click();
+        }
+        }, 5000)
+
+        }
+        else{
+        clearInterval(myTimer);
+        console.log("interval clearing")
+        }
+        };
+
+
+        //Money earner Obsidian
+        let btnearner2 = document.getElementById("auto7");
+        let autoearn2 = 0;
+        let clickedearn2 = 0;
+        btnearner2.addEventListener("click", function () {
+          if (autoearn2==0, clickedearn2==0, coins>=15000){
+            //paytime
+            coins = coins - 15000;
+
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+            clickedearn2 = 1;
+            autoearn2 = 1;
+
+            console.log("clicked= ", Earner2, "auto Earner 2 on= ", autoearn2);
+            messages.innerHTML = "Obsidian Money Earner enabled! It will bring you 500 coins every 5 seconds";
+            btnearner2.disabled = true;
+            btnearner2.innerHTML = "Obsidian Money Earner active";
+          }
+          else if(coins<15000){
+            console.log("Not enough coin! You only have:", coins, "you need 15000");
+            messages.innerHTML = "Not enough coin for the Obsidian Money Earner!";
+        }
+
+});
+
+        document.getElementById("auto7").onclick = Earner2;
+        function Earner2(){
+        if (autoearn2==1) {
+        myTimer = setInterval(
+        function Counting() {
+        for (let i = 0; i < 500; i++) {
+  
+
+        document.getElementById('button1').click();
+        }
+        }, 5000)
+
+        }
+        else{
+        clearInterval(myTimer);
+        console.log("interval clearing")
+        }
+        };
+
+        //Money earner Diamond
+        let btnearner3 = document.getElementById("auto8");
+        let autoearn3 = 0;
+        let clickedearn3 = 0;
+        btnearner3.addEventListener("click", function () {
+          if (autoearn3==0, clickedearn3==0, coins>=20000){
+            //paytime
+            coins = coins - 20000;
+
+            disp.innerHTML = count;
+            MyTotalCoins.innerHTML = coins;
+
+            clickedearn3 = 1;
+            autoearn3 = 1;
+
+            console.log("clicked= ", Earner3, "auto Earner 3 on= ", autoearn3);
+            messages.innerHTML = "Diamond Money Earner enabled! It will bring you 1000 coins every 5 seconds";
+            btnearner3.disabled = true;
+            btnearner3.innerHTML = "Diamond Money Earner active";
+          }
+          else if(coins<20000){
+            console.log("Not enough coin! You only have:", coins, "you need 20000");
+            messages.innerHTML = "Not enough coin for the Diamond Money Earner!";
+        }
+
+});
+
+        document.getElementById("auto8").onclick = Earner3;
+        function Earner3(){
+        if (autoearn3==1) {
+        myTimer = setInterval(
+        function Counting() {
+        for (let i = 0; i < 1000; i++) {
+  
+
+        document.getElementById('button1').click();
+        }
+        }, 5000)
+
+        }
+        else{
+        clearInterval(myTimer);
+        console.log("interval clearing")
+        }
+        };
+
+
+
         //RAT
  
         document.getElementById("ratfren").onclick = Ratitup;
@@ -3356,6 +3570,27 @@ btn5.addEventListener("click", function () {
         myTimer = setInterval(
         function Counting() {
      for (let i = 0; i < 50; i++) {
+  
+
+        document.getElementById('button1').click();
+        }
+        }, 6000)
+
+        }
+        else{
+        clearInterval(myTimer);
+        console.log("interval clearing")
+        }
+        };
+
+        //Gobbo
+ 
+        document.getElementById("Goblin").onclick = Goblinhire;
+        function Goblinhire(){
+        if (Goblinison==1) {
+        myTimer = setInterval(
+        function Counting() {
+     for (let i = 0; i < 200; i++) {
   
 
         document.getElementById('button1').click();

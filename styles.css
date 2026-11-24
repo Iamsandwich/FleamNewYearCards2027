@@ -187,9 +187,66 @@ font-size: 1.8vh;
     border-color: #544d34;
 }
 
+#Gacha10:hover, #allowsortingG10:hover{
+      background-color: #a19565;
+      color: wheat;
+}
+
+#Gacha10:active, #allowsortingG10:active{
+      background-color: #514824;
+      color: wheat;
+}
+
 .sort10active{
     background-color: #554a20;
 }
+
+
+#Gacha50, #allowsortingG50{
+    background-color: #5d7af9;
+    border-color: #1b1b6e;
+    color: white;
+}
+
+#Gacha50:hover, #allowsortingG50:hover{
+      background-color: #2c2e55;
+      color: rgb(90, 157, 238);
+}
+
+#Gacha50:active, #allowsortingG50:active{
+     background-color: #101128;
+}
+
+#Gacha100, #allowsortingG100{
+    background-color: #ffce1d;
+    border-color: #67521e;
+    color: rgb(0, 0, 0);
+}
+
+#Gacha100:hover, #allowsortingG100:hover{
+      background-color: #824f1b;
+      color: rgb(255, 255, 255);
+}
+
+#Gacha100:active, #allowsortingG100:active{
+     background-color: #2c260e;
+}
+
+#Gacha200, #allowsortingG200{
+    background-color: #090807;
+    border-color: #5e5e5e;
+    color: rgb(255, 255, 255);
+}
+
+#Gacha200:hover, #allowsortingG200:hover{
+      background-color: #777777;
+      color: rgb(0, 0, 0);
+}
+
+#Gacha200:active, #allowsortingG200:active{
+     background-color: #e6e6e6;
+}
+
 
 
 .gacha10card img , .gacha50card img , .gacha100card img, .gacha200card img{
@@ -353,6 +410,8 @@ font-size: 1.8vh;
 
 #cardtablefav{
     display: inline-block;
+
+    z-index: 2;
     
 
     background-image: url(IMG/Backgrounds/pinkvelvet.jpg);
@@ -379,6 +438,8 @@ font-size: 1.8vh;
 #Bin{
 display: inline-block;
     position: absolute;
+
+    z-index: 2;
 
     background-color: #000000;
     width: 10vw;
@@ -434,6 +495,10 @@ transition: transform 0.5s;
     text-shadow: 0 0 2px white, 0 0 10px rgb(153, 205, 63);
 }
 
+#congratsgacha50{
+    text-shadow: 0 0 2px rgb(45, 75, 147), 0 0 10px rgb(28, 47, 57);
+}
+
 #autobase{
     background-color: #dcd4fa;
     color: rgb(25, 23, 50);
@@ -476,7 +541,34 @@ transition: transform 0.5s;
     border-style: double;
 }
 
-#autobase:disabled, #auto:disabled, #auto2:disabled, #auto3:disabled, #auto4:disabled, #auto5:disabled{
+#auto6{
+    background-image: repeating-linear-gradient(45deg, rgb(250, 10, 62), rgb(255, 125, 50), rgb(255, 215, 54), rgb(130, 250, 90),  rgb(75, 207, 255),  rgb(29, 69, 250),  rgb(109, 11, 134),  rgb(250, 10, 62));
+    color: rgb(29, 19, 10);
+    border-color: rgb(250, 239, 249);
+    border-style:dotted;
+    border-width: 0.5vh;
+    text-shadow: 0 0 10px rgb(255, 216, 20);
+}
+
+#auto7{
+    background-image: repeating-linear-gradient(45deg, rgb(50, 10, 61), rgb(60, 53, 122), rgb(152, 143, 206), rgb(27, 18, 63), rgb(50, 10, 61));
+    color: rgb(253, 253, 253);
+    border-color: rgb(252, 255, 69);
+    border-style:dotted;
+    border-width: 0.5vh;
+    text-shadow: 0 0 10px rgb(85, 127, 255);
+}
+
+#auto8{
+    background-image: repeating-linear-gradient(45deg, rgb(48, 193, 255), rgb(203, 245, 255), rgb(35, 137, 155), rgb(255, 255, 255), rgb(48, 193, 255));
+    color: rgb(25, 19, 19);
+    border-color: rgb(255, 255, 255);
+    border-style:dotted;
+    border-width: 0.5vh;
+    text-shadow: 0 0 10px rgb(255, 255, 255);
+}
+
+#autobase:disabled, #auto:disabled, #auto2:disabled, #auto3:disabled, #auto4:disabled, #auto5:disabled, #auto6:disabled, #auto7:disabled, #auto8:disabled{
 
  opacity: 20%;
 }
@@ -695,7 +787,7 @@ transition: transform 0.5s;
 
 }
 
-#ratfren{
+#ratfren, #Goblin{
     min-height: 10vw;
     width: fit-content;
     height: fit-content;
@@ -703,17 +795,26 @@ transition: transform 0.5s;
     align-self: center;
     text-align: center;
     background-color: #d9d7d9;
-    border-color: #4a4c53;
+    border-color: #838690;
 }
 
-#ratfren:disabled{
-    border-color: #887a7a;
+#Goblin{
+    background-color: rgb(120, 175, 120);
+    border-color: #3e7f45;
 }
 
-#ratfren img{
+#ratfren:disabled,  #Goblin:disabled{
+    --border-color: #887a7a;
+}
+
+#ratfren img,  #Goblin img{
     display: block;
     align-items: center;
      align-self: center;
      text-align: center;
      width: 8vw;
+}
+#Goblin img{
+    border-radius: 50vh;
+    text-align: center;
 }
