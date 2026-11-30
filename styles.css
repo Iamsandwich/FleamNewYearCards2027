@@ -818,3 +818,29 @@ transition: transform 0.5s;
     border-radius: 50vh;
     text-align: center;
 }
+
+#secretcodeform{
+    color: rgb(129, 45, 59);
+}
+
+#code{
+background-color: #090807;
+}
+
+#code{
+    border-radius: 50vh;
+    border-style:dashed;
+    border-color: rgb(92, 33, 43);
+    background-image: repeating-linear-gradient(45deg, rgb(255, 109, 194), rgb(255, 137, 63), rgb(255, 240, 69),  rgb(255, 146, 248));;
+}
+
+#codesubmit{
+    border-radius: 50vh;
+    border-style:groove;
+    border-color: rgb(92, 33, 43);
+    background-image: repeating-linear-gradient(45deg, rgb(255, 109, 194), rgb(255, 137, 63), rgb(255, 240, 69),  rgb(255, 146, 248));;
+}
+
+#codesubmit:hover{
+    opacity: 70%;
+}

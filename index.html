@@ -70,7 +70,14 @@
                  <button id="auto7">Spend 15000 coins for Obsidian Money Earner!</button>
                  <button id="auto8">Spend 20000 coins for Diamond Money Earner!</button>
 
-                 <button id="Cheat1">Debug cheat button - get 200</button>
+                <button id="Cheat1" hidden>Debug cheat button - get 200</button>
+                <br><br>
+                <form id="secretcodeform" onsubmit="event.preventDefault(); secretcode()">
+                <label for="fname">Secret code:</label>
+                <input type="text" id="code" name="code"><br><br>
+                <input type="submit" value="Submit" id="codesubmit">
+                </form>
+                <p id="demo"></p>
 
 
                  
@@ -90,7 +97,7 @@
           
         </div>
             <div id="list">
-                <h2>There are xx total cards! <br> How many did you get?</h2>
+                <h2>There are 80 total cards! <br> How many did you get?</h2>
                     <h3>
                         All-time coins earned: <span id="display">0</span> 
                     </h3>
@@ -2609,7 +2616,40 @@ wheremyfuckingcrads()
         {
             image:"IMG/Gacha200/The_Balowl_14.PNG",
             name:"The Balowl",
-            number:"134",
+            number:"14",
+            rarity:3,
+            stars:"★★★",
+            effect:"IMG/Backgrounds/rainbowsmallstars.gif",
+            percent:"10",
+ 
+        },
+        
+        {
+            image:"IMG/Gacha200/The_Harvy_15.PNG",
+            name:"The Harvy",
+            number:"15",
+            rarity:2,
+            stars:"★★",
+            effect:"IMG/Backgrounds/cube.gif",
+            percent:"35",
+ 
+        },  
+
+        {
+            image:"IMG/Gacha200/The_Arac_16.jpg",
+            name:"The Arac",
+            number:"16",
+            rarity:1,
+            stars:"★",
+            effect:"IMG/Backgrounds/nodecor.png",
+            percent:"40",
+ 
+        },  
+
+        {
+            image:"IMG/Gacha200/The_Orcus_17.PNG",
+            name:"The Orcus",
+            number:"17",
             rarity:3,
             stars:"★★★",
             effect:"IMG/Backgrounds/rainbowsmallstars.gif",
@@ -2617,6 +2657,39 @@ wheremyfuckingcrads()
  
         },
 
+        {
+            image:"IMG/Gacha200/The_Alipede_18.PNG",
+            name:"The Alipede",
+            number:"18",
+            rarity:3,
+            stars:"★★★",
+            effect:"IMG/Backgrounds/rainbowsmallstars.gif",
+            percent:"10",
+ 
+        },
+        
+        {
+            image:"IMG/Gacha200/The_Love_19.PNG",
+            name:"The Love",
+            number:"19",
+            rarity:4,
+            stars:"★★★★",
+            effect:"IMG/Backgrounds/butterfly.gif",
+            percent:"5",
+ 
+        },
+        
+        {
+            image:"IMG/Gacha200/The_Avyworm_20.PNG",
+            name:"The Avyworm",
+            number:"20",
+            rarity:4,
+            stars:"★★★★",
+            effect:"IMG/Backgrounds/butterfly.gif",
+            percent:"5",
+ 
+        }
+        
     ];
 
     var gen = Math.floor(Math.random() * 100);
@@ -3800,7 +3873,36 @@ function playRandomSound(){
 
 
 
+//secret code
 
+function secretcode() {
+  var x = document.getElementById("secretcodeform");
+  var text = "";
+  var i;
+  for (i = 0; i < x.length ;i++) {
+    text += x.elements[i].value + "<br>";
+  }
+
+  document.getElementById("demo").innerHTML = text;
+
+  if(text == "FleamBest<br>Submit<br>"){
+    document.getElementById("demo").innerHTML = "Correct code!";
+    console.log("correct secret code:", text);
+
+    //get that reward!!
+    gambling.play();
+     coins = coins+20000;
+       count = count + 20000;     
+        disp.innerHTML = count;
+        MyTotalCoins.innerHTML = coins;
+
+        messages.innerHTML = "Happy New Year, Fleampy <3";
+  }
+  else{
+    document.getElementById("demo").innerHTML = "Wrong code!";
+    console.log("bad secret code:", text);
+  }
+}
 
 //draggable???
         const dragElements = document.querySelectorAll(".drag:not(.stopdrag)"); 
