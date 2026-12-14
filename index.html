@@ -91,8 +91,8 @@
             <div>Gambling Corner!</div>
             <div class="gamble1container"><div id="coinflip1">:|</div><button id="Gamble1">Cost:10 Prize:15</button></div>
             <div class="gamble2container"><div id="coinflip2">:|</div><button id="Gamble2">Cost:50 Prize:100</button></div>
-            <div class="gamble3container"><div id="coinflip3">:|</div><button id="Gamble3"><div class="coinflip"></div>Cost:100 Prize:200</button></div>
-            <div class="gamble4container"><div id="coinflip4">:|</div><button id="Gamble4"><div class="coinflip"></div>Cost:200 Prize:500</button></div>
+            <div class="gamble3container"><div id="coinflip3">:|</div><button id="Gamble3">Cost:100 Prize:200</button></div>
+            <div class="gamble4container"><div id="coinflip4">:|</div><button id="Gamble4">Cost:200 Prize:500</button></div>
             <br>
           
         </div>
@@ -2933,7 +2933,7 @@ wheremyfuckingcrads()
             
             gambling.play();
             coins = coins+15;
-            count = count+15
+            count = count+15;
             disp.innerHTML = count;
             MyTotalCoins.innerHTML = coins;
             console.log("Won the coin toss for 10!");
@@ -2991,7 +2991,7 @@ wheremyfuckingcrads()
         if (coins>=50 && chance50>=0.7){
             gambling.play();
             coins = coins+100;
-            count = count+100
+            count = count+100;
             disp.innerHTML = count;
             MyTotalCoins.innerHTML = coins;
             console.log("Won the coin toss for 50!");
@@ -3043,7 +3043,7 @@ wheremyfuckingcrads()
         if (coins>=100 && chance100>=0.7){
             gambling.play();
             coins = coins+200;
-            count = count+200
+            count = count+200;
             disp.innerHTML = count;
             MyTotalCoins.innerHTML = coins;
             console.log("Won the coin toss for 100!");
@@ -3095,7 +3095,7 @@ wheremyfuckingcrads()
         if (coins>=200 && chance200>=0.7){
             gambling.play();
             coins = coins+500;
-            count = count+500
+            count = count+500;
             disp.innerHTML = count;
             MyTotalCoins.innerHTML = coins;
             console.log("Won the coin toss for 200!");
