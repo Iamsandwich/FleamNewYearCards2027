@@ -636,6 +636,21 @@ transition: transform 0.5s;
 #Gamble1:active{
     background-color: #4e5aab;
 }
+
+#Gamble2:active{
+    background-color: #51203b;
+}
+
+#Gamble3:active{
+    background-color: #231410;
+}
+
+#Gamble4:active{
+    background-color: #65bdd0;
+}
+
+
+
 #coinflip1, #coinflip2, #coinflip3, #coinflip4{
     border-radius: 10vh;
     background-color: goldenrod;
